@@ -51,7 +51,7 @@ ise tehlikelidir. PEEL üçüncü bir yol izler:
 Node.js 20 ya da daha yenisi gerekir.
 
 ```bash
-git clone https://github.com/LLCForge/Peel-PHP.git
+git clone https://github.com/ForgeLLC/Peel-PHP.git
 cd Peel-PHP
 npm install
 npm run dev
@@ -229,7 +229,7 @@ Girdi sınırı 50 MB'tır.
 Paket npm'de değil. GitHub'dan kurup giriş modülünü içe aktarın:
 
 ```bash
-npm install github:LLCForge/Peel-PHP
+npm install github:ForgeLLC/Peel-PHP
 ```
 
 ```js

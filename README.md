@@ -51,7 +51,7 @@ PEEL takes a third route:
 You need Node.js 20 or newer.
 
 ```bash
-git clone https://github.com/LLCForge/Peel-PHP.git
+git clone https://github.com/ForgeLLC/Peel-PHP.git
 cd Peel-PHP
 npm install
 npm run dev
@@ -229,7 +229,7 @@ Exit codes: `0` ok, `1` error, `2` usage error, `4` `--fail-on` threshold reache
 The package is not on npm. Install it from GitHub and import the entry module:
 
 ```bash
-npm install github:LLCForge/Peel-PHP
+npm install github:ForgeLLC/Peel-PHP
 ```
 
 ```js

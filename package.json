@@ -9,9 +9,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/LLCForge/Peel-PHP.git"
+    "url": "git+https://github.com/ForgeLLC/Peel-PHP.git"
   },
-  "homepage": "https://github.com/LLCForge/Peel-PHP#readme",
+  "homepage": "https://github.com/ForgeLLC/Peel-PHP#readme",
   "keywords": [
     "deobfuscator",
     "php",
